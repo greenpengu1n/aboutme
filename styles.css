@@ -1,3 +1,20 @@
 .title {
-    color: green;
+    color: orange;
+    font-size: 38px;
+    font-family: 'Josefin Sans', sans-serif;
+    text-align: center;
+    padding: 10px 50px 10px 300px
+}
+
+.paragraph {
+    color: white;
+    font-size: 18px;
+    font-family: 'Josefin Sans', sans-serif;
+    text-align: center;
+    padding: 10px 50px 10px 300px
+}
+
+body {
+    min-height: 100dvh;
+    background: url("images/bg_img_0.jpg") center / cover no-repeat fixed;
 }
