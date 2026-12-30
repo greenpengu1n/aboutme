@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="UTF-8" />
+    <html lang="en">
+     <head>
+        <meta charset="UTF-8">
         <title>Artem's Blog!</title>
-        <link rel="stylesheet" href="styles.css" />
+        <link rel="stylesheet" href="styles.css">
         <script src="script.js"></script>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@100..700&display=swap">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@100..700&amp;display=swap">
     </head>
     <body>
         <nav class="sidebar">
@@ -13,14 +13,35 @@
             <a href="index.html">Home</a>
             <a href="blog.html">Blog</a>
             <a href="what_i_like.html">What I like</a>
+            <a href="guestbook.html">Guestbook</a>
         </nav>
         <br>
-        <h1 class= "title">My Blog</h1>
+        <h1 class="title">My Blog</h1>
 
         <hr>
         <!--insert new blogs here. Dont forget to put <hr> at the end to
         isnert a separator between blgos and to add a time stamp -->
-        <p class="blog_date_stamp">28/11/2026</p>
+
+        <p class="blog_date_stamp">29/12/2026</p>
+        <p class="paragraph_left_nb">I spent time adding content to the "what i like" page. One of the main issues I
+            have been fighting is the white flash when the background image is still loading, but the website is already
+            loaded. The way I fixed it was by adding "background: black;" to the html element in CSS (background itself is
+            in the body element since it is an image). This fix works great, but I do occasinally have to rely on AI to
+            help me fix issues.</p>
+        <p class="paragraph_left_nb">I also added a splash screen when a user opens the website for the 1st time. It lets
+            users know that the website is not designed for mobile devices. I had to make use of local storage to make
+            sure it appears only the 1st time you visit the page.</p>
+        <p class="paragraph_left_nb">Worked on guestbook, but found a plug and play solution
+            <a href="https://www.smartgb.com/?l=en">here</a>, which is way easier to use and has more features than I
+            could ever code myself. I am excited to try it out, but 1st I have to actually start hosting this.</p>
+        <p class="paragraph_left_nb">Added variables for colors in the CSS file. This will allow me to change color and
+            look of the website with a couple clicks instead of having to hunt every color down.</p>
+        <p class="paragraph_left_nb">Last thing for today: I almost deleted half of the website by accident. I dont know
+            yet how to use Git properly, and tried to revert a commit. I almost recovered, although I do have to start
+            over on the "what I like page" from yesterday. I am really stressed about this, because I put a lot of work,
+            and it almost vanished... I really hope this doesnt happen again!</p>
+        <hr>
+        <p class="blog_date_stamp">28/12/2026</p>
         <p class="paragraph_left">Today is the 1st day since I started this website. I find it really fun to tinker with
             and learn new things, it is like a sandbox, but for big kids! </p>
         <p class="paragraph_left_nb">I got the idea of building this website from an XKCD comic
@@ -38,6 +59,6 @@
             pages with information and such. I also wanted to add some cool features like a guest book and a page with
             links to other cool websites! Anyways, this is enough for today, have a great rest of your day! </p>
         <hr>
-
-    </body>
+    <p class="credits">credit for Background: <a href="https://giphy.com/gifs/trippy-abstract-pi-slices-RHIKETUlUINYvV7CAO">Pi-Slices</a></p>
+        </body>
 </html>

@@ -9,24 +9,59 @@
     </head>
 
     <body>
+
+
+
+        <div id="splash" style="display: none">
+            <div class="splash">
+                <h1>Welcome to my website!</h1>
+                <h2>Please note that it is not friendly to mobile devices and might bite! (this message will not be shown again)</h2>
+                <button class="button" id="splash-ok">ok</button>
+            </div>
+        </div>
+
         <nav class="sidebar">
             <br>
             <a href="index.html">Home</a>
             <a href="blog.html">Blog</a>
             <a href="what_i_like.html">What I like</a>
+            <a href="guestbook.html">Guestbook</a>
         </nav>
         <br>
         <h1 class="title">Hello World!</h1>
-        <hr>
-
-        <p class="paragraph_center">how is your day going??</p>
-        <p class="paragraph_center">me persoanlly, great! I am currently writing this website, and it is awesome. I
-            learned git, and am currently learning css, html, and js! Can't wait for the world to see it. Currently it
-            is not hosted anywhere, but i do have a git repo with all of this code. In the future (once the website is
-            more or less functional) i will host it on my server with nginx through cloudflare tunnel to my domain name!</p>
+        <p class="paragraph_center">My name is Artem, and this is my website! Feel free to look around, and dont forget
+            to leave a message in my guestbook)</p>
+        <p class="paragraph_center_nb">This website is hosted on my server, which is an old dell optiplex with 6th gen
+            i5 and 16gb of ram. It goes through nginx, then tailscale (because my ISP doesn't let me to port-forward),
+            to cloudflare tunnel, and then right to your computer! It is a permanent work in progress of a personal site,
+            so it will change in the future. I <a href="blog.html">blog</a> here about whatever projects I'm
+            currently working on and about my interests.</p>
+        <p class="paragraph_center_nb">Also check out the source code <a href="https://github.com/greenpengu1n/aboutme">here</a></p>
         <br>
 
-    </body>
 
+        <script>
+            (function () {
+                var KEY = "splashSeen";
+                var splash = document.getElementById("splash");
+
+                // Show only if the flag has never been set
+                try {
+                    if (!localStorage.getItem(KEY)) {
+                        splash.style.display = "block";
+                    }
+                } catch (e) {
+                    // storage blocked (private mode, cookies disabled) -> just show it
+                    splash.style.display = "block";
+                }
+
+                document.getElementById("splash-ok").addEventListener("click", function () {
+                    splash.style.display = "none";
+                    try { localStorage.setItem(KEY, "1"); } catch (e) {}
+                });
+            })();
+        </script>
+        <p class="credits">credit for Background: <a href="https://giphy.com/gifs/trippy-abstract-pi-slices-RHIKETUlUINYvV7CAO">Pi-Slices</a></p>
+    </body>
 
 </html>
